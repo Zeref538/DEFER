@@ -7,6 +7,8 @@ DEFER measures how often that happens to a small open model, tries to fix it, an
 reports what the fix costs. *To defer* means yielding to something outside
 yourself. The bug is a model that defers to its own memory instead.
 
+**Case study: [docs/case-study.html](https://zeref538.github.io/DEFER/case-study.html).** Replay demo: [docs/index.html](https://zeref538.github.io/DEFER/).
+
 **Status: trained and scored.** Two seeds trained, four arms measured on the
 frozen evaluation set. The headline question has an answer, and so does the
 question of what the answer cost.
